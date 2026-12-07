@@ -127,7 +127,7 @@ On the data given a total of 5 clusters were identified (and defect patterns sub
     </div>
 </div>
 <div class="caption">
-    Simulated wafers from one of four highly distanct defect patterns.
+    Simulated wafers from one of four highly distinct defect patterns.
 </div>
 
 The algorithm correctly identified 4 clusters and correctly classified each simulated wafer in its respective category. The output below was observed:
